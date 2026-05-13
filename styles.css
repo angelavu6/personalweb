@@ -411,61 +411,116 @@ main {
   color: var(--color-body);
 }
 
-.projects-band {
-  display: grid;
-  grid-template-columns: 1.4fr 2fr;
-  gap: var(--space-xl);
-  align-items: start;
-  padding-bottom: var(--space-section);
+.projects-showcase {
+  padding: var(--space-section) 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
 }
 
-.upload-card {
+.section-header {
+  margin-bottom: var(--space-xl);
+}
+
+.section-header h2 {
+  margin: 0 0 8px;
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.section-header p {
+  margin: 0;
+  font-size: 16px;
+  color: var(--color-muted-strong);
+  max-width: 600px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.project-card {
   background: var(--color-surface-card-dark);
   border-radius: var(--radius-xl);
   padding: 24px;
-  display: grid;
-  gap: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.upload-title {
-  font-family: var(--font-display);
-  font-size: 20px;
+.project-status {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  width: fit-content;
+}
+
+.project-status.research {
+  background: rgba(93, 206, 255, 0.15);
+  color: #5dccff;
+}
+
+.project-status.backtest {
+  background: rgba(14, 203, 129, 0.15);
+  color: var(--color-trading-up);
+}
+
+.project-title {
+  margin: 0;
+  font-size: 18px;
   font-weight: 700;
   color: var(--color-on-dark);
 }
 
-.upload-instructions {
+.project-desc {
+  margin: 0;
+  font-size: 14px;
   color: var(--color-muted-strong);
   line-height: 1.5;
 }
 
-.upload-field {
+.project-metrics {
   display: grid;
-  border: 1px dashed var(--color-hairline-on-dark);
-  border-radius: var(--radius-lg);
-  padding: 28px 20px;
-  background: rgba(255,255,255,0.03);
-  color: var(--color-body);
-  cursor: pointer;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--color-hairline-on-dark);
+  border-bottom: 1px solid var(--color-hairline-on-dark);
 }
 
-.upload-field input {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  width: 100%;
-  height: 100%;
-  cursor: pointer;
+.metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
-.upload-placeholder {
-  pointer-events: none;
-  font-size: 14px;
-}
-
-.upload-note {
+.metric-label {
+  font-size: 12px;
   color: var(--color-muted);
-  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  font-family: var(--font-numbers);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-on-dark);
+}
+
+.metric-value.up {
+  color: var(--color-trading-up);
+}
+
+.project-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  align-self: flex-start;
 }
 
 .footer-light {
@@ -515,8 +570,9 @@ main {
 
   .trust-badges,
   .stats-grid,
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
+  .footer-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
   }
 }
 
