@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High-Frequency Signal Detection - Quant Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #fcd535;
+            --color-canvas-dark: #0b0e11;
+            --color-surface-card-dark: #1e2329;
+            --color-on-dark: #ffffff;
+            --color-muted: #707a8a;
+            --color-muted-strong: #929aa5;
+            --color-hairline-on-dark: #2b3139;
+            --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            --font-numbers: "JetBrains Mono", "IBM Plex Sans", monospace;
+            --space-lg: 24px;
+            --space-section: 80px;
+            --radius-xl: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--color-canvas-dark);
+            color: var(--color-on-dark);
+            font-family: var(--font-display);
+            line-height: 1.6;
+        }
+
+        .nav-back {
+            padding: 24px;
+            border-bottom: 1px solid var(--color-hairline-on-dark);
+        }
+
+        .nav-back a {
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .project-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: var(--space-section) var(--space-lg);
+        }
+
+        .project-header {
+            margin-bottom: var(--space-lg);
+        }
+
+        .project-title {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: 0 0 16px;
+        }
+
+        .project-overview {
+            font-size: 18px;
+            color: var(--color-muted-strong);
+            margin-bottom: 32px;
+        }
+
+        .project-section {
+            margin-bottom: 48px;
+        }
+
+        .project-section h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 0 16px;
+        }
+
+        .project-section p {
+            margin: 0 0 16px;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin: 24px 0;
+        }
+
+        .result-item {
+            background: var(--color-surface-card-dark);
+            padding: 24px;
+            border-radius: var(--radius-xl);
+            text-align: center;
+        }
+
+        .result-value {
+            font-family: var(--font-numbers);
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 8px;
+        }
+
+        .result-label {
+            font-size: 14px;
+            color: var(--color-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .files-list {
+            background: var(--color-surface-card-dark);
+            padding: 24px;
+            border-radius: var(--radius-xl);
+        }
+
+        .files-list h3 {
+            margin: 0 0 16px;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .files-list a {
+            display: block;
+            color: var(--color-primary);
+            text-decoration: none;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-title {
+                font-size: 32px;
+            }
+
+            .project-content {
+                padding: 40px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-back">
+        <a href="../index.html">← Back to Portfolio</a>
+    </nav>
+
+    <main class="project-content">
+        <header class="project-header">
+            <h1 class="project-title">High-Frequency Signal Detection</h1>
+            <p class="project-overview">Real-time signal processing pipeline identifying alpha in limit order book microstructure.</p>
+        </header>
+
+        <section class="project-section">
+            <h2>Methodology</h2>
+            <ul>
+                <li>Order book analysis</li>
+                <li>High-frequency signal extraction</li>
+                <li>Latency-optimized execution</li>
+            </ul>
+        </section>
+
+        <section class="project-section">
+            <h2>Results</h2>
+            <div class="results-grid">
+                <div class="result-item">
+                    <div class="result-value">22.1%</div>
+                    <div class="result-label">Annualized Return</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-value">1.87</div>
+                    <div class="result-label">Sharpe Ratio</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-value">-2.9%</div>
+                    <div class="result-label">Max Drawdown</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-section">
+            <div class="files-list">
+                <h3>Project Files</h3>
+                <p>Upload your actual files to the projects folder:</p>
+                <a href="hf_signals.py">🐍 Signal Processing Code</a>
+                <a href="lob_data.csv">📊 Order Book Data</a>
+                <a href="hf_performance.pdf">📄 Performance Analysis</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
