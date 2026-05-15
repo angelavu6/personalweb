@@ -132,6 +132,42 @@
             font-weight: 500;
         }
 
+        .data-table-wrap {
+            overflow-x: auto;
+            margin-top: 24px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 900px;
+            background: #13171d;
+        }
+
+        .data-table th,
+        .data-table td {
+            padding: 12px 14px;
+            border: 1px solid rgba(255,255,255,0.08);
+            text-align: left;
+            font-size: 13px;
+            color: var(--color-on-dark);
+        }
+
+        .data-table th {
+            background: rgba(255,255,255,0.03);
+            color: var(--color-primary);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .data-table td {
+            white-space: nowrap;
+        }
+
+        .data-table tbody tr:hover {
+            background: rgba(255,255,255,0.04);
+        }
+
         @media (max-width: 768px) {
             .results-grid {
                 grid-template-columns: 1fr;
@@ -165,6 +201,137 @@
                 <li>High-frequency signal extraction</li>
                 <li>Latency-optimized execution</li>
             </ul>
+        </section>
+
+        <section class="project-section">
+            <h2>Signal Performance</h2>
+            <p>Annual research signal performance for the high-frequency strategy, including return, Sharpe ratio, and execution quality metrics.</p>
+            <div class="data-table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Year</th>
+                            <th>Alpha</th>
+                            <th>Book Size</th>
+                            <th>PnL</th>
+                            <th>Ret</th>
+                            <th>Sharpe</th>
+                            <th>IR</th>
+                            <th>TVR</th>
+                            <th>Max Draw</th>
+                            <th>Win/Lose</th>
+                            <th>Margin</th>
+                            <th>Long</th>
+                            <th>Short</th>
+                            <th>N Long</th>
+                            <th>N Short</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2021</td>
+                            <td>20.0M</td>
+                            <td>20.0M</td>
+                            <td>16.153M</td>
+                            <td>80.765</td>
+                            <td>3.191</td>
+                            <td>0.167</td>
+                            <td>446.635</td>
+                            <td>8.390</td>
+                            <td>55.890</td>
+                            <td>4.954</td>
+                            <td>9.95M</td>
+                            <td>-9.95M</td>
+                            <td>23</td>
+                            <td>26</td>
+                        </tr>
+                        <tr>
+                            <td>2022</td>
+                            <td>20.0M</td>
+                            <td>20.0M</td>
+                            <td>7.157M</td>
+                            <td>35.785</td>
+                            <td>2.162</td>
+                            <td>0.113</td>
+                            <td>440.933</td>
+                            <td>8.810</td>
+                            <td>55.616</td>
+                            <td>2.223</td>
+                            <td>10.0M</td>
+                            <td>-10.0M</td>
+                            <td>24</td>
+                            <td>25</td>
+                        </tr>
+                        <tr>
+                            <td>2023</td>
+                            <td>20.0M</td>
+                            <td>20.0M</td>
+                            <td>8.712M</td>
+                            <td>43.559</td>
+                            <td>2.557</td>
+                            <td>0.134</td>
+                            <td>449.949</td>
+                            <td>16.140</td>
+                            <td>55.068</td>
+                            <td>2.652</td>
+                            <td>10.0M</td>
+                            <td>-10.0M</td>
+                            <td>24</td>
+                            <td>25</td>
+                        </tr>
+                        <tr>
+                            <td>2024</td>
+                            <td>20.0M</td>
+                            <td>20.0M</td>
+                            <td>4.024M</td>
+                            <td>20.065</td>
+                            <td>0.786</td>
+                            <td>0.041</td>
+                            <td>449.715</td>
+                            <td>24.840</td>
+                            <td>50.273</td>
+                            <td>1.222</td>
+                            <td>10.0M</td>
+                            <td>-10.0M</td>
+                            <td>24</td>
+                            <td>25</td>
+                        </tr>
+                        <tr>
+                            <td>2025</td>
+                            <td>20.0M</td>
+                            <td>20.0M</td>
+                            <td>5.953M</td>
+                            <td>35.623</td>
+                            <td>1.835</td>
+                            <td>0.096</td>
+                            <td>444.658</td>
+                            <td>13.710</td>
+                            <td>56.066</td>
+                            <td>2.195</td>
+                            <td>10.0M</td>
+                            <td>-10.0M</td>
+                            <td>24</td>
+                            <td>26</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total</strong></td>
+                            <td><strong>20.0M</strong></td>
+                            <td><strong>41.999M</strong></td>
+                            <td><strong>43.159</strong></td>
+                            <td><strong>2.047</strong></td>
+                            <td><strong>0.107</strong></td>
+                            <td><strong>446.378</strong></td>
+                            <td><strong>24.840</strong></td>
+                            <td><strong>54.583</strong></td>
+                            <td><strong>2.649</strong></td>
+                            <td><strong>9.99M</strong></td>
+                            <td><strong>-9.99M</strong></td>
+                            <td><strong>23.8</strong></td>
+                            <td><strong>25.4</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
         <section class="project-section">

@@ -21,8 +21,8 @@
           <a href="#contact">Contact</a>
         </nav>
         <div class="nav-actions">
-          <button class="button-secondary">Sign In</button>
-          <button class="button-primary-pill">Upload</button>
+          <button class="button-secondary" data-action="sign-in">Sign In</button>
+          <button class="button-primary-pill" data-action="upload-nav">Upload</button>
         </div>
       </header>
 
@@ -33,14 +33,12 @@
             <h1>Upload and share your quantitative strategies with precision.</h1>
             <p>Showcase research notebooks, backtests, model results, and production-ready signals in a polished quant portfolio.</p>
             <div class="hero-actions">
-              <button class="button-primary">Upload Project</button>
-              <button class="button-secondary-light">Browse Work</button>
+              <button class="button-primary" data-action="upload">Upload Project</button>
+              <button class="button-secondary-light" data-action="browse">Browse Work</button>
             </div>
             <div class="hero-search-card">
-              <div class="search-input">
-                <span class="search-label">Search strategies, datasets, notebooks</span>
-              </div>
-              <button class="button-primary-pill small">Add Project</button>
+              <input type="text" class="hero-search-input" placeholder="Search strategies, datasets, notebooks" aria-label="Search strategies" />
+              <button class="button-primary-pill small" data-action="add-project">Add Project</button>
             </div>
           </div>
 
@@ -53,13 +51,13 @@
           </aside>
         </section>
 
-        <section class="projects-showcase">
+        <section id="research" class="projects-showcase">
           <div class="section-header">
             <h2>Research & Backtests</h2>
             <p>Quantitative strategies tested and validated across multiple market regimes.</p>
           </div>
           
-          <div class="projects-grid">
+          <div id="projects" class="projects-grid">
             <div class="project-card">
               <div class="project-status research">Research</div>
               <h3 class="project-title">Momentum Reversion Strategy</h3>
@@ -145,6 +143,52 @@
             </div>
           </div>
         </section>
+
+        <section id="insights" class="insights-band">
+          <div class="section-header">
+            <h2>Latest Insights</h2>
+            <p>Explore highlights from recent strategy performance and data research.</p>
+          </div>
+          <div class="insights-grid">
+            <div class="insight-card">
+              <h3>Live Signal Dashboard</h3>
+              <p>Simulate alpha pulses from intraday microstructure signals.</p>
+              <button class="button-secondary-light" data-action="browse">Open dashboard</button>
+            </div>
+            <div class="insight-card">
+              <h3>Risk Regime Tracker</h3>
+              <p>Track regime transitions and stress events across asset classes.</p>
+              <button class="button-secondary-light" data-action="browse">View tracker</button>
+            </div>
+            <div class="insight-card">
+              <h3>Portfolio Stress Test</h3>
+              <p>Review downside scenarios and capital efficiency simulations.</p>
+              <button class="button-secondary-light" data-action="browse">See backtests</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="upload" class="upload-section">
+          <div class="upload-card">
+            <div>
+              <h2>Upload your next strategy</h2>
+              <p>Share notebooks, results, and decks with a polished portfolio page.</p>
+            </div>
+            <div class="upload-actions">
+              <label class="button-primary-pill" for="projectUploadInput">Choose File</label>
+              <input id="projectUploadInput" type="file" hidden />
+              <button class="button-secondary-light" data-action="upload">Upload Now</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+          <div class="contact-card">
+            <h2>Contact</h2>
+            <p>Get in touch for collaboration, data access, or strategy reviews.</p>
+            <button class="button-primary" data-action="contact">Send a message</button>
+          </div>
+        </section>
       </main>
 
       <footer class="footer-light">
@@ -190,6 +234,8 @@
           </div>
         </div>
       </footer>
+      <div id="toast" class="toast toast-hidden" role="status" aria-live="polite"></div>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>
